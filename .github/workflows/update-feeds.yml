@@ -2,7 +2,7 @@ name: Update feeds
 
 on:
   schedule:
-    - cron: '*/30 * * * *'   # every 30 minutes
+    - cron: '7,37 * * * *'   # twice an hour, off the busy :00/:30 marks
   workflow_dispatch:          # adds a "Run workflow" button in the Actions tab
 
 permissions:
